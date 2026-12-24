@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm WildAurora20 🔧
 
-<!--
-**WildAurora20/WildAurora20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. Game developer.
 
-Here are some ideas to get you started:
+> Hi there — Indie hacker · Python & SQL · speaks Bulgarian · photography 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `TypeScript` · `Python & FastAPI` · `JavaScript & Node.js` · `Java & Kotlin` · `Julia` · `Python & PyTorch`
+
+### On my radar
+
+- clean code
+- CLI design
+
+### About me
+
+- 🔭 Currently building a browser extension
+- 💬 Ask me about clean code
+
+### Off-screen
+
+- Enjoys kayaking
+- Happiest with a coffee and a blank page
